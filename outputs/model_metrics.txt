@@ -1,0 +1,40 @@
+FARMER GUIDER AI - MODEL METRICS
+==================================================
+
+DATASET INFORMATION
+--------------------------------------------------
+Dataset rows: 2200
+Number of input features: 7
+Features: N, P, K, temperature, humidity, ph, rainfall
+Crop label used during training: No
+
+K-MEANS EVALUATION RESULTS
+--------------------------------------------------
+K = 2 | Inertia = 11738.01 | Silhouette Score = 0.4168
+K = 3 | Inertia = 9489.46 | Silhouette Score = 0.2519
+K = 4 | Inertia = 8105.86 | Silhouette Score = 0.2553
+K = 5 | Inertia = 6856.21 | Silhouette Score = 0.2925
+K = 6 | Inertia = 6045.33 | Silhouette Score = 0.3044
+K = 7 | Inertia = 5248.63 | Silhouette Score = 0.3333
+K = 8 | Inertia = 4842.08 | Silhouette Score = 0.3266
+K = 9 | Inertia = 4472.48 | Silhouette Score = 0.3321
+K = 10 | Inertia = 4110.15 | Silhouette Score = 0.3488
+
+MODEL SELECTION RESULTS
+--------------------------------------------------
+Best K according to Silhouette Score: 2
+Best Silhouette Score: 0.4168
+Selected Final K: 7
+Final Model Silhouette Score: 0.3333
+
+Selection Reason: K=7 was selected after considering the Elbow Method, Silhouette Score, cluster interpretability, and usefulness for farmer recommendations.
+
+CLUSTER SIZES
+--------------------------------------------------
+Cluster 0: 430 samples (19.55%)
+Cluster 1: 335 samples (15.23%)
+Cluster 2: 524 samples (23.82%)
+Cluster 3: 200 samples (9.09%)
+Cluster 4: 291 samples (13.23%)
+Cluster 5: 222 samples (10.09%)
+Cluster 6: 198 samples (9.00%)
