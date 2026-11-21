@@ -1,8 +1,8 @@
-I’m inspecting the application entry point and dependencies now so the setup instructions match the actual code.I have enough repository context to draft it. I’ll now create the README directly in `main`, preserving the repository’s existing structure and setup commands.# Farmer Guider AI 🌾
+# Farmer Guider AI 🌾
 
 An interactive Streamlit application that uses **K-Means clustering** to group farming conditions by soil nutrients and environmental factors. It provides cluster-based crop suggestions, irrigation advice, fertilizer guidance, and soil-management recommendations.
 
-> **Educational decision-support only:** Recommendations should not replace soil testing or professional agricultural advice.
+**Educational decision-support only:** Recommendations should not replace soil testing or professional agricultural advice.
 
 ## Features
 
